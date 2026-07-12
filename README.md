@@ -1,4 +1,4 @@
-# 👨🏾‍💻 Henrique Cavalcante
+# 💻 Henrique Cavalcante
 
 **`Desenvolvedor Front-end`**
 
