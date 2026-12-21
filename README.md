@@ -34,7 +34,7 @@ Trago mais de 6 anos de experiência em atendimento ao público e organização 
 - **Engenharia de Software** — Gran Faculdade (EAD) · em andamento
 - **DevClub:** HTML, CSS Intermediário, JavaScript, Git & GitHub e Engenharia de Prompt (IA Club, aproveitamento 10)
 - **Inteligência Artificial:** Aplicações e Ferramentas de IA e Primeiros Passos na IA (Daxus), Imersão em IA (Gran Faculdade)
-- **Forward** — McKinsey.org
+- **Forward** (resolução de problemas, comunicação e liderança pessoal) — McKinsey.org
 
 ## 📫 Contato
 
