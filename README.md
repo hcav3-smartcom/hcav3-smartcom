@@ -18,6 +18,7 @@ Trago mais de 6 anos de experiência em atendimento ao público e organização 
 </div>
 
 - **Front-End:** HTML5 semântico, CSS3 (layouts responsivos), JavaScript (DOM, funções e métodos de array como map, filter e reduce)
+- **APIs:** consumo de APIs REST com fetch e async/await
 - **Versionamento:** Git e GitHub
 - **Inteligência Artificial:** Engenharia de Prompt e ferramentas de IA generativa
 
@@ -25,7 +26,8 @@ Trago mais de 6 anos de experiência em atendimento ao público e organização 
 
 | Projeto | O que faz | Links |
 | --- | --- | --- |
-| 💱 Conversor de Moedas | Converte Real para Dólar, Euro, Libra e Bitcoin | [Código](https://github.com/hcav3-smartcom/currency-converter) · [Ver online](https://hcav3-smartcom.github.io/currency-converter/) |
+| 🌦️ Dev Previsão | Previsão do tempo de qualquer cidade, consumindo as APIs do Open-Meteo | [Código](https://github.com/hcav3-smartcom/dev-previsao) · [Ver online](https://hcav3-smartcom.github.io/dev-previsao/) |
+| 💱 Conversor de Moedas | Converte Real para Dólar, Euro, Libra e Bitcoin com cotações em tempo real (AwesomeAPI) | [Código](https://github.com/hcav3-smartcom/currency-converter) · [Ver online](https://hcav3-smartcom.github.io/currency-converter/) |
 | 🍔 Hamburgueria | Cardápio dinâmico com forEach, map, reduce e filter | [Código](https://github.com/hcav3-smartcom/test-burguer) · [Ver online](https://hcav3-smartcom.github.io/test-burguer/) |
 | ✊ Jokenpô | Pedra, papel e tesoura contra o computador, com placar | [Código](https://github.com/hcav3-smartcom/jokenpo) · [Ver online](https://hcav3-smartcom.github.io/jokenpo/) |
 
